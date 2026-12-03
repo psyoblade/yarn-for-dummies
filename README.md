@@ -4,6 +4,9 @@
 > [Hadoop Distributed Shell](https://github.com/psyoblade/hadoop/tree/aa74a303ed30a057893c6d2d9fb1e07e7d1f4a7d/hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-distributedshell/src/main/java/org/apache/hadoop/yarn/applications/distributedshell) 을 참고하여 개발합니다
 
 
+### HelloWorld v2
+> Async 버전으로 개발
+
 ### NetCatClient v1
 > 
 

@@ -80,7 +80,8 @@ project(':hadoop-yarn-applications') {
         duplicatesStrategy = DuplicatesStrategy.INCLUDE
         manifest {
 //            attributes "Main-Class": "me.suhyuk.yarn.helloworld.v1.HelloWorld"
-            attributes "Main-Class": "me.suhyuk.yarn.netcat.v2.NetCatClient"
+//            attributes "Main-Class": "me.suhyuk.yarn.netcat.v2.NetCatClient"
+            attributes "Main-Class": "me.suhyuk.yarn.helloworld.v2.HelloWorld"
         }
         from {
             configurations.compileClasspath.collect { it.isDirectory() ? it : zipTree(it) }
